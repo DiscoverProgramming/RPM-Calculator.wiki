@@ -1,1 +1,0 @@
-# RPM Calculator Project Wiki
