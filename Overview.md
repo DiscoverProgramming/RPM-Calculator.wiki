@@ -1,1 +1,0 @@
-The RPM Calculator is a simple web application designed to calculate the Revolutions Per Minute (RPM) of a vehicle's engine based on user input. It takes into account the vehicle's speed, tire diameter, rear gear ratio, and transmission gear ratio to compute the RPM.
